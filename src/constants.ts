@@ -74,7 +74,8 @@ export const MODE = {
   zoom1: {range: [188, 212] as [number, number], s: 1.647, tx: -97.5, ty: -232.9 - 13 * 1.647},
   zoom2: {range: [339, 372] as [number, number], s: 1.713, tx: -461.1, ty: -561.4 - 13 * 1.713},
   arcs: {
-    color: '#e3e3e3',
+    // measured band pixels fit 0.40 * bg + 128.6 -> semi-transparent #d6d6d6 at 60 %
+    color: 'rgba(214,214,214,0.6)',
     // S-band = two circular arcs joined behind the brain at the crossing point.
     // Arc 1 (top): arc of circle A, radius ~1029, stroke ~113 (the band is
     // slightly wider in its upper part), from off-screen top-left to the crossing.

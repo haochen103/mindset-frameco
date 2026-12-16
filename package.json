@@ -1,0 +1,24 @@
+{
+  "name": "mindset-frameco-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of the 'Mindset · FrameCo 动态思维模式' motion clip (720x1280, 60fps, 9.87s)",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "render": "remotion render Mindset out/mindset-frameco.mp4",
+    "still": "remotion still Mindset out/preview.png --frame=180",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.6.3"
+  }
+}
